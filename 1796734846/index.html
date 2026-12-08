@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#ef4b3c" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Bonko" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <title>Bonko</title>
+    <script type="module" crossorigin src="/assets/index-DTJeqTT_.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CmrWw9UO.css">
+  </head>
+  <body>
+    <div id="shell">
+      <div id="app">
+        <div class="awning"></div>
+        <header>
+          <button id="gemsBtn" type="button" class="pill"><i id="gemIcon"></i><b id="gems">0</b></button>
+          <div class="purse">
+            <div class="coins"><span class="coin" id="coinIcon"></span><b id="coins">0</b></div>
+            <small id="rate"></small>
+          </div>
+          <button id="mute" type="button" class="iconbtn"></button>
+        </header>
+        <button id="strip" type="button">
+          <span class="where"><b id="cityName"></b><small id="cityLap"></small></span>
+          <span id="chain"></span>
+          <span id="msChip"></span>
+          <span id="streakChip" hidden></span>
+          <span id="nextChip" hidden></span>
+        </button>
+        <section id="goals"></section>
+        <section id="orders"></section>
+        <main id="boardWrap">
+          <div id="board"></div>
+          <div id="crewBar" hidden><button id="crewBtn" type="button"></button></div>
+          <div id="crew"></div>
+        </main>
+        <footer>
+          <button id="sell" type="button" class="side"><i></i><small></small></button>
+          <button id="buy" type="button"><span class="ico"></span><span class="lbl"><b></b><small></small></span></button>
+          <div id="truck" class="side">
+            <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" class="track" /><circle cx="20" cy="20" r="16" class="bar" /></svg><span class="ico"></span>
+          </div>
+        </footer>
+        <nav id="tabs"></nav>
+        <div id="fx"></div>
+        <div id="toast"></div>
+      </div>
+      <div id="scrim" hidden></div>
+      <aside id="panel" hidden>
+        <div class="phead"><h2 id="panelTitle"></h2><div id="pwallet"></div><button id="panelClose" type="button" class="iconbtn"></button></div>
+        <nav id="ptabs"></nav>
+        <div id="panelBody"></div>
+      </aside>
+    </div>
+    <div id="modal" class="overlay" hidden>
+      <div class="card center">
+        <div class="tag" id="mTag"></div>
+        <div class="big" id="mArt"></div>
+        <h2 id="mTitle"></h2>
+        <p id="mText"></p>
+        <button type="button" class="primary" id="mOk"></button>
+        <button type="button" class="ghost" id="mAlt"></button>
+      </div>
+    </div>
+  </body>
+</html>
